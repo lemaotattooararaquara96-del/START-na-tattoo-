@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="START NA TATTOO - Método Lemão Tattoo: Aprenda tatuagem do ZERO ao PROFISSIONAL. Curso 100% online com acesso vitalício. Transforme sua paixão em profissão lucrativa.">
+    <meta name="keywords" content="curso de tatuagem, aprender tatuar, tatuagem online, curso tattoo, método lemão tattoo">
+    <meta name="author" content="Método Lemão Tattoo">
+    <title>START NA TATTOO - Do Zero ao Profissional | Método Lemão Tattoo</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* ========================================
+           RESET E VARIÁVEIS
+        ======================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #ff0055;
+            --secondary-color: #00ffff;
+            --dark-bg: #0a0a0a;
+            --dark-card: #1a1a1a;
+            --dark-card-hover: #252525;
+            --text-primary: #ffffff;
+            --text-secondary: #b0b0b0;
+            --accent-gold: #ffd700;
+            --success-green: #00ff88;
+            --font-heading: 'Bebas Neue', cursive;
+            --font-body: 'Montserrat', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--dark-bg);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* ========================================
+           UTILITÁRIOS
+        ======================================== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            padding: 80px 0;
+            position: relative;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: 3.5rem;
+            text-align: center;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            margin-bottom: 50px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 20px 50px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            text-decoration: none;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: var(--font-heading);
+            letter-spacing: 1px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-color), #cc0044);
+            color: var(--text-primary);
+            box-shadow: 0 10px 30px rgba(255, 0, 85, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(255, 0, 85, 0.6);
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s;
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        /* ========================================
+           HERO SECTION
+        ======================================== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, rgba(10, 10, 10, 0.95), rgba(26, 26, 26, 0.95)),
+                        url('https://placehold.co/1920x1080/1a1a1a/ffffff?text=TATTOO+BACKGROUND') center/cover;
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: repeating-linear-gradient(
+                0deg,
+                transparent,
+                transparent 2px,
+                rgba(255, 0, 85, 0.03) 2px,
+                rgba(255, 0, 85, 0.03) 4px
+            );
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            padding: 20px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255, 0, 85, 0.2);
+            border: 2px solid var(--primary-color);
+            padding: 10px 25px;
+            border-radius: 30px;
+            margin-bottom: 30px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .hero h1 {
+            font-family: var(--font-heading);
+            font-size: 5rem;
+            line-height: 1.1;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 0 0 20px rgba(255, 0, 85, 0.5);
+        }
+
+        .hero h1 .highlight {
+            color: var(--primary-color);
+            display: block;
+            font-size: 6rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 40px;
+            color: var(--text-secondary);
+            font-weight: 300;
+        }
+
+        .hero-cta {
+            margin-top: 40px;
+        }
+
+        .hero-features {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+
+        .hero-feature {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1rem;
+            color: var(--text-secondary);
+        }
+
+        .hero-feature i {
+            color: var(--success-green);
+            font-size: 1.3rem;
+        }
+
+        /* ========================================
+           SEÇÃO DE DOR
+        ======================================== */
+        .pain-section {
+            background: var(--dark-card);
+            border-top: 3px solid var(--primary-color);
+            border-bottom: 3px solid var(--primary-color);
+        }
+
+        .pain-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .pain-card {
+            background: var(--dark-bg);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 4px solid var(--primary-color);
+            transition: all 0.3s ease;
+        }
+
+        .pain-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 10px 30px rgba(255, 0, 85, 0.2);
+        }
+
+        .pain-card i {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .pain-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        .pain-card p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        /* ========================================
+           SOLUÇÃO
+        ======================================== */
+        .solution-section {
+            background: linear-gradient(135deg, var(--dark-bg), var(--dark-card));
+        }
+
+        .solution-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            margin-top: 50px;
+        }
+
+        .solution-image {
+            position: relative;
+        }
+
+        .solution-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(255, 0, 85, 0.3);
+        }
+
+        .solution-text h3 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--secondary-color);
+            letter-spacing: 2px;
+        }
+
+        .solution-text p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .solution-highlights {
+            margin-top: 30px;
+        }
+
+        .solution-highlight {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: rgba(255, 0, 85, 0.1);
+            border-radius: 10px;
+            border-left: 3px solid var(--primary-color);
+        }
+
+        .solution-highlight i {
+            color: var(--success-green);
+            font-size: 1.5rem;
+        }
+
+        /* ========================================
+           MÓDULOS
+        ======================================== */
+        .modules-section {
+            background: var(--dark-card);
+        }
+
+        .modules-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .module-card {
+            background: var(--dark-bg);
+            padding: 35px;
+            border-radius: 15px;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .module-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+        }
+
+        .module-card:hover {
+            border-color: var(--primary-color);
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(255, 0, 85, 0.3);
+        }
+
+        .module-number {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            color: var(--primary-color);
+            opacity: 0.3;
+            position: absolute;
+            top: 10px;
+            right: 20px;
+        }
+
+        .module-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .module-card ul {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .module-card li {
+            padding: 10px 0;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .module-card li::before {
+            content: '✓';
+            color: var(--success-green);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* ========================================
+           PARA QUEM É
+        ======================================== */
+        .target-section {
+            background: var(--dark-bg);
+        }
+
+        .target-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .target-box {
+            padding: 40px;
+            border-radius: 20px;
+            position: relative;
+        }
+
+        .target-for {
+            background: linear-gradient(135deg, rgba(0, 255, 136, 0.1), rgba(0, 255, 136, 0.05));
+            border: 2px solid var(--success-green);
+        }
+
+        .target-not {
+            background: linear-gradient(135deg, rgba(255, 0, 85, 0.1), rgba(255, 0, 85, 0.05));
+            border: 2px solid var(--primary-color);
+        }
+
+        .target-box h3 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .target-for h3 {
+            color: var(--success-green);
+        }
+
+        .target-not h3 {
+            color: var(--primary-color);
+        }
+
+        .target-box ul {
+            list-style: none;
+        }
+
+        .target-box li {
+            padding: 15px 0;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .target-box li:last-child {
+            border-bottom: none;
+        }
+
+        .target-for li i {
+            color: var(--success-green);
+            font-size: 1.3rem;
+            margin-top: 3px;
+        }
+
+        .target-not li i {
+            color: var(--primary-color);
+            font-size: 1.3rem;
+            margin-top: 3px;
+        }
+
+        /* ========================================
+           DEPOIMENTOS
+        ======================================== */
+        .testimonials-section {
+            background: var(--dark-card);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .testimonial-card {
+            background: var(--dark-bg);
+            padding: 35px;
+            border-radius: 15px;
+            position: relative;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            border-color: var(--secondary-color);
+            transform: translateY(-5px);
+        }
+
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .testimonial-info h4 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        .testimonial-info p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .testimonial-stars {
+            color: var(--accent-gold);
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+        .testimonial-quote {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 3rem;
+            color: var(--primary-color);
+            opacity: 0.2;
+        }
+
+        /* ========================================
+           BÔNUS
+        ======================================== */
+        .bonus-section {
+            background: linear-gradient(135deg, var(--dark-bg), #1a0a0f);
+        }
+
+        .bonus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .bonus-card {
+            background: var(--dark-card);
+            padding: 35px;
+            border-radius: 15px;
+            border: 2px solid var(--accent-gold);
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .bonus-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 40px rgba(255, 215, 0, 0.3);
+        }
+
+        .bonus-badge {
+            position: absolute;
+            top: -15px;
+            right: 20px;
+            background: var(--accent-gold);
+            color: var(--dark-bg);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .bonus-card i {
+            font-size: 3rem;
+            color: var(--accent-gold);
+            margin-bottom: 20px;
+        }
+
+        .bonus-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        .bonus-card p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .bonus-value {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 215, 0, 0.3);
+            font-size: 1.2rem;
+            color: var(--accent-gold);
+            font-weight: bold;
+        }
+
+        /* ========================================
+           OFERTA
+        ======================================== */
+        .offer-section {
+            background: var(--dark-card);
+            border-top: 5px solid var(--primary-color);
+            border-bottom: 5px solid var(--primary-color);
+        }
+
+        .offer-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--dark-bg);
+            padding: 60px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(255, 0, 85, 0.3);
+            text-align: center;
+        }
+
+        .offer-badge {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            animation: pulse 2s infinite;
+        }
+
+        .price-original {
+            font-size: 1.5rem;
+            color: var(--text-secondary);
+            text-decoration: line-through;
+            margin-bottom: 10px;
+        }
+
+        .price-current {
+            font-family: var(--font-heading);
+            font-size: 5rem;
+            color: var(--success-green);
+            margin: 20px 0;
+            text-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+        }
+
+        .price-installments {
+            font-size: 1.3rem;
+            color: var(--text-secondary);
+            margin-bottom: 30px;
+        }
+
+        .offer-features {
+            text-align: left;
+            margin: 40px 0;
+            padding: 30px;
+            background: rgba(255, 0, 85, 0.05);
+            border-radius: 15px;
+        }
+
+        .offer-features li {
+            padding: 12px 0;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .offer-features li i {
+            color: var(--success-green);
+            font-size: 1.3rem;
+        }
+
+        .guarantee-box {
+            margin-top: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, rgba(0, 255, 136, 0.1), rgba(0, 255, 136, 0.05));
+            border: 2px solid var(--success-green);
+            border-radius: 15px;
+        }
+
+        .guarantee-box i {
+            font-size: 3rem;
+            color: var(--success-green);
+            margin-bottom: 15px;
+        }
+
+        .guarantee-box h3 {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        .guarantee-box p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        /* ========================================
+           CTA FINAL
+        ======================================== */
+        .final-cta {
+            background: linear-gradient(135deg, var(--dark-bg), var(--dark-card));
+            text-align: center;
+            padding: 100px 0;
+        }
+
+        .final-cta h2 {
+            font-family: var(--font-heading);
+            font-size: 4rem;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .final-cta p {
+            font-size: 1.3rem;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .urgency-text {
+            display: inline-block;
+            background: rgba(255, 0, 85, 0.2);
+            border: 2px solid var(--primary-color);
+            padding: 15px 30px;
+            border-radius: 10px;
+            margin-top: 30px;
+            font-weight: bold;
+            color: var(--primary-color);
+            animation: pulse 2s infinite;
+        }
+
+        /* ========================================
+           FOOTER
+        ======================================== */
+        footer {
+            background: var(--dark-bg);
+            padding: 40px 0;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        footer p {
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+        }
+
+        footer a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        /* ========================================
+           BOTÃO WHATSAPP FLUTUANTE
+        ======================================== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: #25d366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            z-index: 1000;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.7);
+        }
+
+        /* ========================================
+           RESPONSIVIDADE
+        ======================================== */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .hero h1 .highlight {
+                font-size: 3.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            .solution-content {
+                grid-template-columns: 1fr;
+            }
+
+            .target-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .offer-container {
+                padding: 30px 20px;
+            }
+
+            .price-current {
+                font-size: 3.5rem;
+            }
+
+            .final-cta h2 {
+                font-size: 2.5rem;
+            }
+
+            .btn {
+                padding: 18px 40px;
+                font-size: 1.1rem;
+            }
+
+            .hero-features {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+
+        /* ========================================
+           ANIMAÇÕES
+        ======================================== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        /* Scroll suave */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ========================================
+         HERO SECTION
+    ======================================== -->
+    <section class="hero">
+        <div class="hero-content fade-in-up">
+            <div class="hero-badge">
+                🔥 VAGAS LIMITADAS - TURMA EXCLUSIVA
+            </div>
+            <h1>
+                TRANSFORME SUA VIDA
+                <span class="highlight">START NA TATTOO</span>
+            </h1>
+            <p class="hero-subtitle">
+                Do ZERO ao PROFISSIONAL: Aprenda a tatuar com o Método Lemão Tattoo e conquiste sua liberdade financeira fazendo o que ama
+            </p>
+            <div class="hero-cta">
+                <a href="#oferta" class="btn btn-primary">
+                    QUERO COMEÇAR AGORA <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="hero-features">
+                <div class="hero-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>100% Online</span>
+                </div>
+                <div class="hero-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Acesso Vitalício</span>
+                </div>
+                <div class="hero-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Certificado Incluso</span>
+                </div>
+                <div class="hero-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Suporte Direto</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO DE DOR
+    ======================================== -->
+    <section class="pain-section section">
+        <div class="container">
+            <h2 class="section-title">Você está cansado de...</h2>
+            <p class="section-subtitle">
+                Sabemos exatamente o que você está passando. Essas são as principais frustrações de quem quer viver de tatuagem:
+            </p>
+            <div class="pain-grid">
+                <div class="pain-card">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Trabalho sem Propósito</h3>
+                    <p>Acordar todo dia para um emprego que não te realiza, ganhando pouco e sem perspectiva de crescimento.</p>
+                </div>
+                <div class="pain-card">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <h3>Falta de Dinheiro</h3>
+                    <p>Viver no aperto financeiro, sem conseguir realizar seus sonhos ou ter a vida que sempre quis.</p>
+                </div>
+                <div class="pain-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Sem Tempo Livre</h3>
+                    <p>Passar o dia inteiro trabalhando para os outros, sem tempo para você, sua família ou seus hobbies.</p>
+                </div>
+                <div class="pain-card">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>Medo de Começar</h3>
+                    <p>Ter vontade de tatuar mas não saber por onde começar, com medo de errar ou não ser bom o suficiente.</p>
+                </div>
+                <div class="pain-card">
+                    <i class="fas fa-ban"></i>
+                    <h3>Cursos Caros</h3>
+                    <p>Encontrar apenas cursos presenciais caríssimos ou conteúdos de baixa qualidade na internet.</p>
+                </div>
+                <div class="pain-card">
+                    <i class="fas fa-user-slash"></i>
+                    <h3>Falta de Orientação</h3>
+                    <p>Tentar aprender sozinho mas se sentir perdido, sem um método claro e sem alguém para te guiar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SOLUÇÃO
+    ======================================== -->
+    <section class="solution-section section">
+        <div class="container">
+            <h2 class="section-title">A Solução que Você Procurava</h2>
+            <p class="section-subtitle">
+                O START NA TATTOO é o único curso que te leva do ZERO ao PROFISSIONAL com um método validado e comprovado
+            </p>
+            <div class="solution-content">
+                <div class="solution-image">
+                    <img src="https://placehold.co/600x700/1a1a1a/ffffff?text=METODO+LEMAO+TATTOO" alt="Método Lemão Tattoo">
+                </div>
+                <div class="solution-text">
+                    <h3>MÉTODO LEMÃO TATTOO</h3>
+                    <p>
+                        Desenvolvido após anos de experiência no mercado, o Método Lemão Tattoo é um sistema passo a passo que te ensina TUDO o que você precisa para se tornar um tatuador profissional de sucesso.
+                    </p>
+                    <p>
+                        Não importa se você nunca pegou em uma máquina de tatuar ou se nem sabe desenhar. Nosso método foi criado especialmente para iniciantes que querem resultados reais.
+                    </p>
+                    <div class="solution-highlights">
+                        <div class="solution-highlight">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>Método Validado:</strong> Mais de 2.000 alunos formados</span>
+                        </div>
+                        <div class="solution-highlight">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>Passo a Passo:</strong> Do básico ao avançado de forma progressiva</span>
+                        </div>
+                        <div class="solution-highlight">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>Prática Real:</strong> Aprenda fazendo, não só assistindo</span>
+                        </div>
+                        <div class="solution-highlight">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>Suporte Total:</strong> Tire suas dúvidas diretamente com especialistas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         MÓDULOS
+    ======================================== -->
+    <section class="modules-section section">
+        <div class="container">
+            <h2 class="section-title">O Que Você Vai Aprender</h2>
+            <p class="section-subtitle">
+                Conteúdo completo e estruturado para transformar você em um tatuador profissional
+            </p>
+            <div class="modules-grid">
+                <div class="module-card">
+                    <span class="module-number">01</span>
+                    <h3>Fundamentos da Tatuagem</h3>
+                    <ul>
+                        <li>História e evolução da tatuagem</li>
+                        <li>Estilos de tatuagem</li>
+                        <li>Anatomia da pele</li>
+                        <li>Como a tinta funciona na pele</li>
+                        <li>Profundidade correta da agulha</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <span class="module-number">02</span>
+                    <h3>Biossegurança Total</h3>
+                    <ul>
+                        <li>Normas da ANVISA</li>
+                        <li>Esterilização de materiais</li>
+                        <li>Montagem do espaço de trabalho</li>
+                        <li>Descarte correto de resíduos</li>
+                        <li>Prevenção de contaminações</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <span class="module-number">03</span>
+                    <h3>Materiais e Equipamentos</h3>
+                    <ul>
+                        <li>Tipos de máquinas (bobina, rotativa, pen)</li>
+                        <li>Agulhas: tipos e aplicações</li>
+                        <li>Tintas: marcas e qualidade</li>
+                        <li>Fontes e pedais</li>
+                        <li>Lista completa de fornecedores</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <span class="module-number">04</span>
+                    <h3>Técnicas de Traço</h3>
+                    <ul>
+                        <li>Empunhadura correta</li>
+                        <li>Controle de velocidade</li>
+                        <li>Traços finos e grossos</li>
+                        <li>Curvas e linhas retas</li>
+                        <li>Exercícios práticos progressivos</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <span class="module-number">05</span>
+                    <h3>Preenchimento e Sombra</h3>
+                    <ul>
+                        <li>Técnicas de preenchimento sólido</li>
+                        <li>Degradês e esfumados</li>
+                        <li>Sombreamento realista</li>
+                        <li>Transições suaves</li>
+                        <li>Correção de falhas</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <span class="module-number">06</span>
+                    <h3>Prática em Pele Real</h3>
+                    <ul>
+                        <li>Preparação do cliente</li>
+                        <li>Transferência do desenho</li>
+                        <li>Primeira tatuagem passo a passo</li>
+                        <li>Gerenciamento da dor do cliente</li>
+                        <li>Finalização profissional</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <span class="module-number">07</span>
+                    <h3>Atendimento ao Cliente</h3>
+                    <ul>
+                        <li>Como receber e atender clientes</li>
+                        <li>Consultoria de tatuagem</li>
+                        <li>Cuidados pós-tatuagem</li>
+                        <li>Fidelização de clientes</li>
+                        <li>Gestão de expectativas</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <span class="module-number">08</span>
+                    <h3>Marketing e Vendas</h3>
+                    <ul>
+                        <li>Como conseguir seus primeiros clientes</li>
+                        <li>Instagram para tatuadores</li>
+                        <li>Portfólio profissional</li>
+                        <li>Estratégias de divulgação</li>
+                        <li>Networking no mercado</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <span class="module-number">09</span>
+                    <h3>Precificação Inteligente</h3>
+                    <ul>
+                        <li>Como calcular o valor da sua tatuagem</li>
+                        <li>Custos fixos e variáveis</li>
+                        <li>Tabela de preços</li>
+                        <li>Negociação com clientes</li>
+                        <li>Quando aumentar seus preços</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <span class="module-number">10</span>
+                    <h3>Erros Fatais a Evitar</h3>
+                    <ul>
+                        <li>Erros técnicos mais comuns</li>
+                        <li>Problemas de cicatrização</li>
+                        <li>Questões legais e jurídicas</li>
+                        <li>Armadilhas do mercado</li>
+                        <li>Como se proteger profissionalmente</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <span class="module-number">11</span>
+                    <h3>Montando Seu Estúdio</h3>
+                    <ul>
+                        <li>Estúdio em casa vs. alugado</li>
+                        <li>Investimento inicial necessário</li>
+                        <li>Layout e organização</li>
+                        <li>Legalização do negócio</li>
+                        <li>Crescimento sustentável</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <span class="module-number">12</span>
+                    <h3>Especialização e Futuro</h3>
+                    <ul>
+                        <li>Escolhendo seu estilo</li>
+                        <li>Aperfeiçoamento contínuo</li>
+                        <li>Participação em convenções</li>
+                        <li>Construção de marca pessoal</li>
+                        <li>Próximos passos na carreira</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         PARA QUEM É
+    ======================================== -->
+    <section class="target-section section">
+        <div class="container">
+            <h2 class="section-title">Para Quem é Este Curso?</h2>
+            <div class="target-grid">
+                <div class="target-box target-for">
+                    <h3><i class="fas fa-check-circle"></i> ESTE CURSO É PARA VOCÊ SE:</h3>
+                    <ul>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Você quer aprender tatuagem do ZERO, mesmo sem saber desenhar</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Você está cansado do seu emprego atual e quer uma nova profissão</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Você quer ter liberdade financeira e geográfica</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Você já tatua mas quer se profissionalizar de verdade</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Você quer trabalhar com arte e fazer o que ama</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Você está disposto a praticar e se dedicar ao aprendizado</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Você quer construir uma carreira sólida e lucrativa</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Você busca um método comprovado e estruturado</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="target-box target-not">
+                    <h3><i class="fas fa-times-circle"></i> ESTE CURSO NÃO É PARA VOCÊ SE:</h3>
+                    <ul>
+                        <li>
+                            <i class="fas fa-times"></i>
+                            <span>Você busca fórmulas mágicas ou resultados sem esforço</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-times"></i>
+                            <span>Você não está disposto a praticar e estudar</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-times"></i>
+                            <span>Você quer ficar rico da noite para o dia</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-times"></i>
+                            <span>Você não leva a biossegurança a sério</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-times"></i>
+                            <span>Você não tem comprometimento com a qualidade</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-times"></i>
+                            <span>Você não está disposto a investir em materiais básicos</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-times"></i>
+                            <span>Você busca apenas um hobby passageiro</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         DEPOIMENTOS
+    ======================================== -->
+    <section class="testimonials-section section">
+        <div class="container">
+            <h2 class="section-title">O Que Nossos Alunos Dizem</h2>
+            <p class="section-subtitle">
+                Mais de 2.000 alunos já transformaram suas vidas com o Método Lemão Tattoo
+            </p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <span class="testimonial-quote">"</span>
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">MC</div>
+                        <div class="testimonial-info">
+                            <h4>Mariana Costa</h4>
+                            <p>Ex-vendedora, hoje tatuadora</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                    <p class="testimonial-text">
+                        "Eu trabalhava em loja ganhando um salário mínimo. Sempre tive vontade de tatuar mas achava impossível. Com o START NA TATTOO aprendi do zero e hoje já tenho minha própria clientela. Minha renda triplicou e trabalho com o que amo!"
+                    </p>
+                </div>
+
+                <div class="testimonial-card">
+                    <span class="testimonial-quote">"</span>
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">RS</div>
+                        <div class="testimonial-info">
+                            <h4>Rafael Santos</h4>
+                            <p>Tatuador há 8 meses</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                    <p class="testimonial-text">
+                        "Tentei aprender sozinho por anos e não saía do lugar. O método do curso é incrível, tudo muito bem explicado. Em 3 meses já estava tatuando clientes reais. Hoje tenho agenda cheia e ganho mais de R$ 5 mil por mês!"
+                    </p>
+                </div>
+
+                <div class="testimonial-card">
+                    <span class="testimonial-quote">"</span>
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">JO</div>
+                        <div class="testimonial-info">
+                            <h4>Júlia Oliveira</h4>
+                            <p>Tatuadora profissional</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                    <p class="testimonial-text">
+                        "Melhor investimento que já fiz! O curso é completíssimo, desde biossegurança até como conseguir clientes. O suporte é excelente, sempre que tive dúvidas fui respondida rapidamente. Recomendo de olhos fechados!"
+                    </p>
+                </div>
+
+                <div class="testimonial-card">
+                    <span class="testimonial-quote">"</span>
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">TA</div>
+                        <div class="testimonial-info">
+                            <h4>Thiago Almeida</h4>
+                            <p>Ex-motorista de app</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                    <p class="testimonial-text">
+                        "Eu dirigia 12 horas por dia e mal conseguia pagar as contas. Decidi investir no curso e foi a melhor decisão da minha vida. Hoje trabalho 4-5 horas por dia, ganho o dobro e ainda tenho tempo para minha família!"
+                    </p>
+                </div>
+
+                <div class="testimonial-card">
+                    <span class="testimonial-quote">"</span>
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">CA</div>
+                        <div class="testimonial-info">
+                            <h4>Camila Andrade</h4>
+                            <p>Tatuadora iniciante</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                    <p class="testimonial-text">
+                        "Eu não sabia nem desenhar! Achei que nunca conseguiria tatuar. Mas o curso me mostrou que é possível sim. As aulas são muito didáticas e o passo a passo funciona de verdade. Já fiz mais de 50 tatuagens!"
+                    </p>
+                </div>
+
+                <div class="testimonial-card">
+                    <span class="testimonial-quote">"</span>
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">LP</div>
+                        <div class="testimonial-info">
+                            <h4>Lucas Pereira</h4>
+                            <p>Dono de estúdio</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                    <p class="testimonial-text">
+                        "Comecei tatuando em casa depois do curso. Em 1 ano já consegui alugar meu próprio estúdio. O módulo de precificação e marketing foi essencial para eu crescer rápido. Hoje tenho 3 tatuadores trabalhando comigo!"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         BÔNUS
+    ======================================== -->
+    <section class="bonus-section section">
+        <div class="container">
+            <h2 class="section-title">Bônus Exclusivos</h2>
+            <p class="section-subtitle">
+                Além do curso completo, você recebe estes bônus incríveis totalmente GRÁTIS
+            </p>
+            <div class="bonus-grid">
+                <div class="bonus-card">
+                    <span class="bonus-badge">BÔNUS #1</span>
+                    <i class="fas fa-list-ul"></i>
+                    <h3>Lista VIP de Fornecedores</h3>
+                    <p>
+                        Acesso exclusivo à nossa lista completa de fornecedores confiáveis de máquinas, agulhas, tintas e todos os materiais necessários. Economize tempo e dinheiro comprando nos lugares certos!
+                    </p>
+                    <div class="bonus-value">Valor: R$ 197,00</div>
+                </div>
+
+                <div class="bonus-card">
+                    <span class="bonus-badge">BÔNUS #2</span>
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Guia Completo de Biossegurança</h3>
+                    <p>
+                        E-book exclusivo com todos os protocolos de biossegurança, checklists de esterilização e documentos necessários para trabalhar dentro das normas da ANVISA.
+                    </p>
+                    <div class="bonus-value">Valor: R$ 147,00</div>
+                </div>
+
+                <div class="bonus-card">
+                    <span class="bonus-badge">BÔNUS #3</span>
+                    <i class="fas fa-images"></i>
+                    <h3>Pack de 500+ Artes Prontas</h3>
+                    <p>
+                        Mais de 500 desenhos prontos para você treinar e usar com seus clientes. Diversos estilos: old school, minimalista, blackwork, fine line e muito mais!
+                    </p>
+                    <div class="bonus-value">Valor: R$ 297,00</div>
+                </div>
+
+                <div class="bonus-card">
+                    <span class="bonus-badge">BÔNUS #4</span>
+                    <i class="fas fa-users"></i>
+                    <h3>Grupo VIP no Telegram</h3>
+                    <p>
+                        Acesso ao grupo exclusivo de alunos onde você pode tirar dúvidas, compartilhar trabalhos, fazer networking e receber feedback de outros tatuadores.
+                    </p>
+                    <div class="bonus-value">Valor: R$ 247,00</div>
+                </div>
+
+                <div class="bonus-card">
+                    <span class="bonus-badge">BÔNUS #5</span>
+                    <i class="fas fa-file-contract"></i>
+                    <h3>Modelos de Contratos</h3>
+                    <p>
+                        Contratos profissionais prontos para usar com seus clientes, termos de responsabilidade e documentos legais que protegem você e seu negócio.
+                    </p>
+                    <div class="bonus-value">Valor: R$ 197,00</div>
+                </div>
+
+                <div class="bonus-card">
+                    <span class="bonus-badge">BÔNUS #6</span>
+                    <i class="fas fa-instagram"></i>
+                    <h3>Estratégias de Instagram</h3>
+                    <p>
+                        Aulas extras ensinando como usar o Instagram para atrair clientes, criar conteúdo que vende e construir uma marca forte como tatuador.
+                    </p>
+                    <div class="bonus-value">Valor: R$ 347,00</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         OFERTA
+    ======================================== -->
+    <section class="offer-section section" id="oferta">
+        <div class="container">
+            <div class="offer-container">
+                <div class="offer-badge">
+                    🔥 OFERTA ESPECIAL POR TEMPO LIMITADO
+                </div>
+                <h2 class="section-title">Garanta Sua Vaga Agora</h2>
+
+                <div class="price-original">
+                    De R$ 2.997,00
+                </div>
+                <div class="price-current">
+                    R$ 497
+                </div>
+                <div class="price-installments">
+                    ou 12x de R$ 49,17 no cartão
+                </div>
+
+                <ul class="offer-features">
+                    <li><i class="fas fa-check-circle"></i> Acesso VITALÍCIO ao curso completo</li>
+                    <li><i class="fas fa-check-circle"></i> 12 módulos com mais de 150 aulas</li>
+                    <li><i class="fas fa-check-circle"></i> Certificado de conclusão</li>
+                    <li><i class="fas fa-check-circle"></i> Suporte direto com especialistas</li>
+                    <li><i class="fas fa-check-circle"></i> Atualizações gratuitas para sempre</li>
+                    <li><i class="fas fa-check-circle"></i> Todos os 6 bônus exclusivos (valor R$ 1.432)</li>
+                    <li><i class="fas fa-check-circle"></i> Acesso imediato após a compra</li>
+                    <li><i class="fas fa-check-circle"></i> Assista de qualquer dispositivo</li>
+                </ul>
+
+                <a href="#" class="btn btn-primary" style="font-size: 1.5rem; padding: 25px 60px; margin: 30px 0;">
+                    QUERO GARANTIR MINHA VAGA AGORA
+                </a>
+
+                <div class="guarantee-box">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Garantia Incondicional de 15 Dias</h3>
+                    <p>
+                        Você tem 15 dias para acessar todo o conteúdo do curso. Se por qualquer motivo você não ficar satisfeito, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia. O risco é todo nosso!
+                    </p>
+                </div>
+
+                <div style="margin-top: 30px; padding: 20px; background: rgba(255, 0, 85, 0.1); border-radius: 10px;">
+                    <p style="margin: 0; color: var(--text-secondary);">
+                        <i class="fas fa-lock" style="color: var(--success-green);"></i>
+                        <strong>Pagamento 100% Seguro</strong> - Seus dados estão protegidos com criptografia SSL
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         CTA FINAL
+    ======================================== -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Sua Nova Vida Começa Agora</h2>
+            <p>
+                Não deixe o medo ou a insegurança te impedirem de conquistar a liberdade que você merece. 
+                Milhares de pessoas já transformaram suas vidas com o START NA TATTOO. 
+                <strong>Chegou a sua vez!</strong>
+            </p>
+            <a href="#oferta" class="btn btn-primary" style="font-size: 1.5rem; padding: 25px 60px;">
+                SIM, EU QUERO MUDAR MINHA VIDA!
+            </a>
+            <div class="urgency-text">
+                ⚠️ ATENÇÃO: Vagas limitadas nesta turma! Garanta a sua agora.
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+    ======================================== -->
+    <footer>
+        <div class="container">
+            <p><strong>START NA TATTOO - Método Lemão Tattoo</strong></p>
+            <p>© 2024 Todos os direitos reservados</p>
+            <p style="margin-top: 20px;">
+                <a href="#">Política de Privacidade</a> | 
+                <a href="#">Termos de Uso</a> | 
+                <a href="#">Contato</a>
+            </p>
+            <p style="margin-top: 20px; font-size: 0.9rem;">
+                Este site não faz parte do Facebook ou Facebook Inc. Além disso, este site NÃO é endossado pelo Facebook de nenhuma maneira. 
+                FACEBOOK é uma marca registrada da FACEBOOK, Inc.
+            </p>
+        </div>
+    </footer>
+
+    <!-- ========================================
+         BOTÃO WHATSAPP FLUTUANTE
+    ======================================== -->
+    <a href="https://wa.me/5511999999999?text=Olá!%20Tenho%20interesse%20no%20curso%20START%20NA%20TATTOO" 
+       class="whatsapp-float" 
+       target="_blank"
+       aria-label="Contato WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ========================================
+         JAVASCRIPT
+    ======================================== -->
+    <script>
+        // Smooth scroll para links internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animação de fade in ao scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observar cards e elementos
+        document.querySelectorAll('.pain-card, .module-card, .testimonial-card, .bonus-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // Botão CTA - Substitua o link abaixo pelo seu link de checkout
+        document.querySelectorAll('.btn-primary').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                // Descomente e adicione seu link de checkout aqui:
+                // window.location.href = 'https://pay.hotmart.com/SEU_LINK_AQUI';
+
+                // Por enquanto, apenas previne o comportamento padrão
+                if (this.getAttribute('href') === '#' || this.getAttribute('href') === '#oferta') {
+                    // Permite scroll para #oferta
+                    return;
+                }
+                e.preventDefault();
+                alert('Adicione seu link de checkout no JavaScript! Procure por "SEU_LINK_AQUI" no código.');
+            });
+        });
+
+        // Contador de urgência (opcional)
+        function startCountdown() {
+            const countdownElement = document.querySelector('.urgency-text');
+            if (!countdownElement) return;
+
+            // Define 24 horas a partir de agora
+            const endTime = new Date().getTime() + (24 * 60 * 60 * 1000);
+
+            const timer = setInterval(() => {
+                const now = new Date().getTime();
+                const distance = endTime - now;
+
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                if (distance < 0) {
+                    clearInterval(timer);
+                    return;
+                }
+
+                // Você pode descomentar para adicionar contador:
+                // countdownElement.innerHTML = `⏰ Oferta expira em: ${hours}h ${minutes}m ${seconds}s`;
+            }, 1000);
+        }
+
+        // Descomente para ativar o contador:
+        // startCountdown();
+    </script>
+
+</body>
+</html>
